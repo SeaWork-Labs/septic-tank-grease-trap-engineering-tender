@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "化粪池与隔油池工程招投标"
+display_name_en: "Septic Tank and Grease Trap Engineering Tenders"
+short_description: "化粪池隔油池工程首页快查，区分土建成品供装与清掏维护，按需核验容积接口，半年分析披露样本"
+description: "查询化粪池与隔油池工程招中标线索，区分池体新建改造、成品设备供货安装、排水综合包及清掏维护。默认近30天第1页，两类设施按或关系检索并分别标注；按需核验材质容积、处理量口径、土建管道接口、验收和资格原文。分析默认近6个月，不把清掏服务或综合包内含当独立可参与施工商机。"
+default_prompt: "使用 $septic-tank-grease-trap-engineering-tender 查询化粪池与隔油池工程招投标，默认全国近30天第1页，两类按或关系检索并分别标注；按需核验池体成品、容积接口和验收，分析默认近6个月并说明样本限制。"
+examples_zh:
+- "查询江苏近30天化粪池与隔油池工程招投标，先展示第1页，两类分别标注，区分新建改造、成品供装与清掏维护，列出匹配依据和待核验项。"
+- "核验我提供的池体工程公告，整理用途材质、容积处理量口径、土建管道接口、验收和资格要求，不补造池型、抗浮参数或资格结论。"
+- "分析化粪池与隔油池工程招中标情况，未指定时间时默认近6个月，分列设施类型、池体施工、成品供装与维护，说明样本覆盖和金额边界，再考虑是否扩展历史范围。"
+examples_en:
+- "Find septic tank and grease trap engineering notices and awards in Jiangsu from the past 30 days, starting with page one, labeling the two facility types separately and distinguishing construction, retrofits, prefabricated supply and installation and cleaning or maintenance, with matching evidence and unverified items."
+- "Check my tank works notice for use, materials, volume and throughput definitions, civil and pipeline interfaces, acceptance and stated qualifications without inventing tank designs, anti-buoyancy parameters or eligibility conclusions."
+- "Analyze septic tank and grease trap tenders and awards, defaulting to the past six calendar months when unspecified, separating facility types, tank construction, prefabricated supply and installation and maintenance, and disclosing sample and amount limitations before offering a longer period."
+interface:
+  display_name: "化粪池与隔油池工程招投标"
+  short_description: "化粪池隔油池工程首页快查，区分土建成品供装与清掏维护，按需核验容积接口，半年分析披露样本"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $septic-tank-grease-trap-engineering-tender 查询化粪池与隔油池工程招投标，默认全国近30天第1页，两类按或关系检索并分别标注；按需核验池体成品、容积接口和验收，分析默认近6个月并说明样本限制。"
